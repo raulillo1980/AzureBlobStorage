@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlobManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81c63ed08dc92ba58c0da74c028264f7242ad0fc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bbb33ca46240019dbdd8051e96faa062073af235")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlobManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlobManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
