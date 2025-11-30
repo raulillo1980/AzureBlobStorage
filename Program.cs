@@ -8,7 +8,7 @@ public class Program
 {
     private const string blobServiceEndpoint = "https://swtstgrgcdevwe012.blob.core.windows.net/";
     private const string storageAccountName = "swtstgrgcdevwe012";
-    private const string storageAccountKey = "wwlqyShG6tNZ+bBQB4ucdAyxGscYSSN8yHAytpVHZC1VkHg/UgBYPuFc50XIeYIr5MIPZ+8OcCdO+ASta0HXXA==";
+    private const string storageAccountKey = "";
 
 
 
